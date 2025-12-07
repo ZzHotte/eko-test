@@ -1,4 +1,4 @@
-# 3. System Architecture, API, and Database Overview
+### **3. System Architecture, API, and Database Overview**
 
 This section provides a comprehensive technical reference for the EkoEarn platform's architecture, enabling incoming developers to quickly navigate the codebase and understand system integration points. It maps each functional feature to its implementation across the frontend, backend, and database layers, documents the complete API surface, and explains the data flow from user interaction to persistence and visualization. This documentation serves as the primary technical handover resource for continuing development work.Retry
 

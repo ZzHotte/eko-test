@@ -128,7 +128,7 @@ See the following detailed docs for each area:
 | **Code Review & Quality Assurance** | [Password Authentication Implementation](docs/sprint2/code-review/code_review_authentication.md) | Evaluates login, password handling, and recovery flow with applied improvements. |
 |  | [Google SSO Integration in Authentication System](docs/sprint2/code-review/code_review_auth_sso.md) | Reviews SSO/auth flow for security and compliance, noting issues and fixes. |
 |  | [Scope 3 Emissions Calculation Engine](docs/sprint2/code-review/code_review_scope3_emissions.md) | Checks emission calculator design and accuracy, with feedback integration. |
-| **Product Demonstration & Deployment** | [Demo Video](https://www.youtube.com/watch?v=RCmeHrTTYVA) | Sprint 2 demo covering current status and key feature development progress. |
+| **Product Demonstration & Deployment** | [Demo Video](https://youtu.be/a0VOXpuN2Tg) | Sprint 2 demo covering current status and key feature development progress. |
 |                | [Schema Difference Analysis](docs/sprint2/schema_diff_analysis.md) | Records schema differences, migration steps, risks, and final recommendation |
 | **Feedback from Previous Sprint** | [Feedback Reactions](docs/sprint2/feedback_reactions.md) | Summarises Sprint 1 feedback and documents how it was addressed in Sprint 2 through improved tasks, documentation, and planning. |
 
@@ -147,7 +147,7 @@ See the following detailed docs for each area:
 |  | [Sprint 3 Code Review](docs/sprint3/Sprint-3-Code-Review.md) | Comprehensive code review covering Scope 3 emissions engine, SSO integration, and dashboard components with quality feedback and improvements. |
 | **Ethical Considerations** | [Ethical Considerations](docs/sprint3/Ethical-Considerations.md) | Addresses ethical implications of sustainability data collection, user privacy in challenge tracking, and responsible AI usage in platform features. |
 | **Cyber Security Considerations** | [Cyber Security Considerations](docs/sprint3/Cyber-Security-Considerations.md) | Documents security measures for SSO implementation, data encryption standards, and vulnerability assessments for user data protection. |
-| **Product Demonstration & Deployment** | [Demo Video](https://youtu.be/brscV-ab8KY) | Sprint 3 demo showcasing Enhanced SSO authentication flow, Notification System, Challenge Visualisation and Emissions calculator. |
+| **Product Demonstration & Deployment** | [Demo Video](https://youtu.be/IIyUI1K28LE) | Sprint 3 demo showcasing Enhanced SSO authentication flow, Notification System, Challenge Visualisation and Emissions calculator. |
 
 ### Sprint4
 
@@ -159,8 +159,12 @@ See the following detailed docs for each area:
 | **Final Testing** | [Testing and Quality Assurance](docs/sprint4/Testing-Handover.md) | Automated testing strategy, UAT procedures, test coverage metrics, bug resolution summary, known issues list, and testing recommendations for future development. |
 | **Client Engagement** | [Client Feedback and Future Development Roadmap](docs/sprint4/Feedback-Handover.md) | Client feedback summary, operational clarification questions for future enhancement, and prioritized development roadmap (P0/P1/P2) with recommended next steps. |
 | **Deployment & Setup** | [Tech Setup, Deployment and Credentials Access Information](docs/sprint4/Deployment-Handover.md) | Local development setup instructions, cloud deployment configuration on Replit, environment variable management, and credential access guidelines with troubleshooting support. |
+| **Role & Authentication Architecture** | [Role Management Guide](docs/sprint4/Role-Management.md) | Detailed instructions for adding new roles and managing access permissions, including database schema modifications, frontend/backend guard implementation, and best practices for role-based access control. |
+|  | [Authentication & Authorization Architecture](docs/sprint4/Authentication-Authorization.md) | Comprehensive analysis of authentication and authorization control mechanisms, including JWT session management, three-layer guard system, security measures, and route protection examples. |
+| **Data Reference** | [Challenge Creation Demo List](docs/sprint4/challenge_creation_demo_list.csv) | Sample challenge data for testing challenge creation workflows and bulk participant enrollment functionality. |
+|  | [Scope 3 Emission Factors](docs/sprint4/scope3_emission_factors.csv) | Complete emission factor dataset (97 entries) covering 15 Scope 3 categories with EPA 2024, DEFRA 2023, and NGER 2024 compliance factors for emissions calculation engine. |
 | **Final Presentation** | [Final Presentation Slides](docs/sprint4/COMP90082%20Final%20Presentation.pdf) | Comprehensive project presentation covering problem statement, solution architecture, technical implementation, demo walkthrough, and future roadmap for stakeholder review. |
-| **Product Demonstration** | [Final Product Demo](https://youtu.be/iyHRBawNWgs) | Complete demonstration video showcasing all implemented features including SSO authentication, Scope 3 calculator, challenge management, sector-adaptive dashboards, and ESG reporting capabilities. |
+| **Product Demonstration** | [Final Product Demo](https://youtu.be/jdvlsevU2j4) | Complete demonstration video showcasing all implemented features including SSO authentication, Scope 3 calculator, challenge management, sector-adaptive dashboards, and ESG reporting capabilities. |
 
 ---
 

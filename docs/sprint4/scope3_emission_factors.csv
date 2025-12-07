@@ -1,0 +1,98 @@
+id,scope3_category,method,item_name,EPA_2024_factor,DEFRA_2023_factor,NGER_2024_factor,created_at,updated_at
+1,purchased_goods_services,average-data,Hard drive,19.5,20,20.7,11:48:52,11:48:52
+2,purchased_goods_services,average-data,Integrated circuits,9.75,10,10.35,11:48:52,11:48:52
+3,purchased_goods_services,average-data,Liquid Crystal Display (LCD),39,40,41.4,11:48:52,11:48:52
+4,purchased_goods_services,average-data,Semiconductors,68.25,70,72.45,11:48:53,11:48:53
+5,purchased_goods_services,average-data,Battery,2.925,3,3.105,11:48:53,11:48:53
+6,purchased_goods_services,average-data,Keyboard,2.925,3,3.105,11:48:54,11:48:54
+7,purchased_goods_services,spend-based,Plastic (PS),0.2925,0.3,0.3105,11:48:54,11:48:54
+8,purchased_goods_services,spend-based,Plastic (ABS),0.2925,0.3,0.3105,11:48:54,11:48:54
+9,purchased_goods_services,spend-based,PET (film),0.2925,0.3,0.3105,11:48:55,11:48:55
+10,purchased_goods_services,spend-based,Aluminum,0.4875,0.5,0.5175,11:48:55,11:48:55
+11,purchased_goods_services,spend-based,Steel,0.195,0.2,0.207,11:48:55,11:48:55
+12,purchased_goods_services,spend-based,Cyclohexane,0.195,0.2,0.207,11:48:56,11:48:56
+13,purchased_goods_services,spend-based,Epoxy resin,0.2925,0.3,0.3105,11:48:56,11:48:56
+14,purchased_goods_services,spend-based,Copper,0.2925,0.3,0.3105,11:48:56,11:48:56
+15,purchased_goods_services,spend-based,Glass,0.39,0.4,0.414,11:48:57,11:48:57
+16,capital_goods,average-data,Hard drive,19.5,20,20.7,11:48:57,11:48:57
+17,capital_goods,average-data,Integrated circuits,9.75,10,10.35,11:48:57,11:48:57
+18,capital_goods,average-data,Liquid Crystal Display (LCD),39,40,41.4,11:48:58,11:48:58
+19,capital_goods,average-data,Semiconductors,68.25,70,72.45,11:48:58,11:48:58
+20,capital_goods,average-data,Battery,2.925,3,3.105,11:48:58,11:48:58
+21,capital_goods,average-data,Keyboard,2.925,3,3.105,11:48:59,11:48:59
+22,capital_goods,spend-based,Plastic (PS),0.2925,0.3,0.3105,11:48:59,11:48:59
+23,capital_goods,spend-based,Plastic (ABS),0.2925,0.3,0.3105,11:48:59,11:48:59
+24,capital_goods,spend-based,PET (film),0.2925,0.3,0.3105,11:49:00,11:49:00
+25,capital_goods,spend-based,Aluminum,0.4875,0.5,0.5175,11:49:00,11:49:00
+26,capital_goods,spend-based,Steel,0.195,0.2,0.207,11:49:00,11:49:00
+27,capital_goods,spend-based,Cyclohexane,0.195,0.2,0.207,11:49:01,11:49:01
+28,capital_goods,spend-based,Epoxy resin,0.2925,0.3,0.3105,11:49:01,11:49:01
+29,capital_goods,spend-based,Copper,0.2925,0.3,0.3105,11:49:01,11:49:01
+30,capital_goods,spend-based,Glass,0.39,0.4,0.414,11:49:02,11:49:02
+31,fuel_energy_activities,average-data,Electricity,0.432,0.45,0.477,11:49:02,11:49:02
+32,fuel_energy_activities,average-data,Fuel - Natural Gas,0.432,0.45,0.477,11:49:02,11:49:02
+33,fuel_energy_activities,average-data,Fuel - Diesel,0.432,0.45,0.477,11:49:03,11:49:03
+34,fuel_energy_activities,average-data,Cooling,0.432,0.45,0.477,11:49:03,11:49:03
+35,fuel_energy_activities,average-data,Heat,0.432,0.45,0.477,11:49:03,11:49:03
+36,fuel_energy_activities,average-data,Steam,0.432,0.45,0.477,11:49:04,11:49:04
+37,business_travel,distance-based,Road Travel - Average Gasoline Car,1.94,2,2.1,11:49:04,11:49:04
+38,business_travel,distance-based,Road Travel - Four Wheel Drive,3.88,4,4.2,11:49:04,11:49:04
+39,business_travel,distance-based,Road Travel - Hybrid Car,0.97,1,1.05,11:49:05,11:49:05
+40,business_travel,distance-based,Air Travel - Long Haul,4.85,5,5.25,11:49:05,11:49:05
+41,business_travel,distance-based,Air Travel - Short Haul,5.82,6,6.3,11:49:05,11:49:05
+42,business_travel,spend-based,"Truck (rigid, >3.5-7.5t)",0.0388,0.04,0.042,11:49:06,11:49:06
+43,business_travel,spend-based,Air (long haul),0.1455,0.15,0.1575,11:49:06,11:49:06
+44,business_travel,spend-based,"Container 2,000–2,999 TEU",0.0485,0.05,0.0525,11:49:06,11:49:06
+45,waste_operations,waste-type-specific,Plastic - Landfill,38.4,40,42.4,11:49:07,11:49:07
+46,waste_operations,waste-type-specific,Plastic - Incinerated with energy recovery,1.92,2,2.12,11:49:07,11:49:07
+47,waste_operations,waste-type-specific,Plastic - Recycle,9.6,10,10.6,11:49:07,11:49:07
+48,waste_operations,waste-type-specific,Water disposal - Wastewater,0.48,0.5,0.53,11:49:08,11:49:08
+49,waste_operations,average-data,Landfill,288,300,318,11:49:08,11:49:08
+50,waste_operations,average-data,Incinerated with energy recovery,0,0,0,11:49:08,11:49:08
+51,waste_operations,average-data,Recycle - Zero Emission,0,0,0,11:49:09,11:49:09
+52,waste_operations,average-data,Recycle - Low Emission,9.6,10,10.6,11:49:09,11:49:09
+53,waste_operations,average-data,Composted,28.8,30,31.8,11:49:09,11:49:09
+54,employee_commuting,distance-based,Rail,9.7,10,10.5,11:49:10,11:49:10
+55,employee_commuting,distance-based,Car,14.55,15,15.75,11:49:10,11:49:10
+56,employee_commuting,distance-based,Foot,1,1,1,11:49:10,11:49:10
+57,employee_commuting,distance-based,Bus,4.85,5,5.25,11:49:11,11:49:11
+58,business_travel,distance-based,Clean Energy Car,1.2,1.1,1.15,11:49:11,11:49:11
+59,business_travel,distance-based,Clean Energy Car,1.2,1.1,1.15,11:49:11,11:49:11
+60,business_travel,distance-based,Clean Energy Car,1.2,1.1,1.15,11:49:12,11:49:12
+61,upstream_transportation_and_distribution,distance-based,"Truck (rigid, >3.5-7.5t)",0.194,0.2,0.21,11:49:12,11:49:12
+62,upstream_transportation_and_distribution,distance-based,Air (long haul),0.97,1,1.05,11:49:12,11:49:12
+63,upstream_transportation_and_distribution,distance-based,"Container 2,000–2,999 TEU",0.0485,0.05,0.0525,11:49:13,11:49:13
+64,upstream_transportation_and_distribution,spend-based,"Truck (rigid, >3.5-7.5t)",0.0388,0.04,0.042,11:49:13,11:49:13
+65,upstream_transportation_and_distribution,spend-based,Air (long haul),0.1455,0.15,0.1575,11:49:13,11:49:13
+66,upstream_transportation_and_distribution,spend-based,"Container 2,000–2,999 TEU",0.0485,0.05,0.0525,11:49:14,11:49:14
+67,upstream_leased_assets,asset-specific,Natural gas,0.195,0.2,0.207,11:49:14,11:49:14
+68,upstream_leased_assets,asset-specific,Electricity,0.6825,0.7,0.7245,11:49:14,11:49:14
+69,upstream_leased_assets,asset-specific,Fugitive emissions,1462.5,1500,1552.5,11:49:15,11:49:15
+70,upstream_leased_assets,average-data,Residential Building,2.4375,2.5,2.5875,11:49:15,11:49:15
+71,upstream_leased_assets,average-data,Office,6.5325,6.7,6.9345,11:49:15,11:49:15
+72,upstream_leased_assets,average-data,Studio Theater,3.0225,3.1,3.2085,11:49:16,11:49:16
+73,downstream_transportation_and_distribution,distance-based,"Truck (rigid, >3.5-7.5t)",0.194,0.2,0.21,11:49:16,11:49:16
+74,downstream_transportation_and_distribution,distance-based,Air (long haul),0.97,1,1.05,11:49:16,11:49:16
+75,downstream_transportation_and_distribution,distance-based,"Container 2,000–2,999 TEU",0.0485,0.05,0.0525,11:49:17,11:49:17
+76,downstream_transportation_and_distribution,spend-based,"Truck (rigid, >3.5-7.5t)",0.0388,0.04,0.042,11:49:17,11:49:17
+77,downstream_transportation_and_distribution,spend-based,Air (long haul),0.1455,0.15,0.1575,11:49:17,11:49:17
+78,downstream_transportation_and_distribution,spend-based,"Container 2,000–2,999 TEU",0.0485,0.05,0.0525,11:49:18,11:49:18
+79,processing_sold_products,site-specific,Natural Gas,0.195,0.2,0.207,11:49:18,11:49:18
+80,processing_sold_products,site-specific,Waste products,0.4875,0.5,0.5175,11:49:18,11:49:18
+81,processing_sold_products,average-data,"Candy mixing, cooking, molding, cooling, wrapping, and packaging",1.4625,1.5,1.5525,11:49:19,11:49:19
+82,processing_sold_products,site-specific,Electricity,0.4875,0.5,0.5175,11:49:19,11:49:19
+83,use_of_sold_products,direct-product-use,Washing machine X100,0.4875,0.5,0.5175,11:49:19,11:49:19
+84,use_of_sold_products,direct-product-use,Washing machine X200,0.4875,0.5,0.5175,11:49:20,11:49:20
+85,use_of_sold_products,direct-product-use,Iron Y123,0.4875,0.5,0.5175,11:49:20,11:49:20
+86,use_of_sold_products,indirect-product-use,30°C cotton wash,0.4875,0.5,0.5175,11:49:20,11:49:20
+87,use_of_sold_products,indirect-product-use,40°C cotton wash,0.4875,0.5,0.5175,11:49:21,11:49:21
+88,use_of_sold_products,indirect-product-use,90°C cotton wash,0.4875,0.5,0.5175,11:49:21,11:49:21
+89,use_of_sold_products,sold-intermediate-product,airplane engine,0.2925,0.3,0.3105,11:49:21,11:49:21
+90,end_of_life_sold_products,waste-type-specific,Landfill,0.2925,0.3,0.3105,11:49:22,11:49:22
+91,end_of_life_sold_products,waste-type-specific,Incinerated,0.975,1,1.035,11:49:22,11:49:22
+92,end_of_life_sold_products,waste-type-specific,Recycled,0,0,0,11:49:22,11:49:22
+93,investments,average-data,Telecommunication,0.585,0.6,0.621,11:49:23,11:49:23
+94,investments,average-data,Pharmaceutical,0.4875,0.5,0.5175,11:49:23,11:49:23
+95,investments,average-data,Energy generation,2.925,3,3.105,11:49:23,11:49:23
+96,investments,average-data,Food and beverage,1.95,2,2.07,11:49:24,11:49:24
+97,investments,average-data,Apparel,1.4625,1.5,1.5525,11:49:24,11:49:24

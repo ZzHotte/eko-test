@@ -1,4 +1,4 @@
-# **6. Tech Setup, Deployment and Credentials Access Information**
+### **6. Tech Setup, Deployment and Credentials Access Information**
 
 This section provides essential information for setting up the EkoEarn platform in both local development and cloud production environments. It includes environment requirements, configuration steps, and guidance on accessing deployment credentials.
 
@@ -101,7 +101,22 @@ For detailed step-by-step instructions, refer to the comprehensive technical set
 
 **Deployment Platform:**
 
-The EkoEarn platform is deployed on **Replit** cloud infrastructure with the following configuration:
+**Accessing the Replit Deployment Platform:**
+
+Our development team's version of the EkoEarn platform is hosted at the following Replit link:
+
+* **Replit Project URL**: [https://replit.com/join/mkzkzbkkrl-zz9078](https://replit.com/join/mkzkzbkkrl-zz9078)
+
+**How to Use the Replit Platform:**
+
+1. **Access**: Navigate to the Replit project URL
+2. **View Code**: Access all project files in the left file explorer panel
+3. **Monitor Logs**: Check the Console tab at the bottom to view server logs and deployment status
+4. **Manage Secrets (env)**: Click the lock icon in the left sidebar to view/edit environment variables
+5. **Restart Application**: Click the "Run" button at the top to restart the server if needed
+
+
+The EkoEarn platform is deployed with the following configuration:
 
 * **Production URL**: https://capstone-ekoearn-comp90082.replit.app/
 * **Database**: NeonDB (PostgreSQL cloud instance)
@@ -109,17 +124,6 @@ The EkoEarn platform is deployed on **Replit** cloud infrastructure with the fol
 * **Authentication**: Google OAuth 2.0
 * **Payment Processing**: Stripe
 * **Email Delivery**: SendGrid
-
-**Deployment Branch:**
-
-All cloud-specific configuration and deployment adaptations are maintained in the **`deploy`** branch of the repository. This branch contains:
-
-* Replit-specific configuration files
-* Environment variable mappings for cloud execution
-* Build optimizations for production deployment
-* Modified startup scripts for Replit container environment
-
-**Important**: The `deploy` branch code may differ from the `main` branch due to platform-specific requirements. Future developers should review both branches to understand deployment-specific modifications.
 
 **Environment Variables Configuration:**
 
@@ -152,14 +156,14 @@ The Replit platform automatically builds and deploys the application when change
 
 ---
 
-#### 3. Credentials and Access Information
+#### 3. Credentials and Access Information Detail
 
 **Credentials Location:**
 
 All sensitive credentials, API keys, and service endpoints are securely stored in:
 
 * **Local Development**: `.env` file in the repository root (`/src/.env`)
-* **Cloud Deployment**: Replit Secrets management interface
+* **Cloud Deployment**: Replit **Secrets** management interface
 
 **Services Requiring Credentials:**
 

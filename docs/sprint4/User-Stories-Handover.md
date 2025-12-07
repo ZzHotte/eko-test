@@ -81,12 +81,24 @@ The following sections detail how each major functional area was implemented, in
   1. Click "Create Challenge" in dashboard
   2. Define challenge parameters (name, description, duration, carbon impact goal)
   3. Set reward structure (eco-coins per action)
-  4. Upload participant lists via CSV/Excel or integrate via API
-  5. Assign participants to challenge
-  6. Launch and monitor challenge progress
+  4. Upload participant lists via Excel file following the required format:
+     - Single column containing email addresses
+     - First row must be labelled "Email"
+     - Example format:
+       | Email |
+       |-------|
+       | user1@university.edu |
+       | user2@university.edu |
+  5. System validates uploaded emails against registered users
+  6. Launch challenge (visible only to users within the same institution)
+
+* **Important Notes**: Please note the following when using the challenge creation feature:
+    - The email Excel file must follow the format shown in the sample template, with a single column containing emails and the first row labelled "Email."
+    - The emails in the Excel file must match existing registered emails. Otherwise, the database will not record them, and an error message will be displayed.
+    - For a challenge to appear on the user side, the institution ID of both the challenge creator and the challenge participants must be identical. This ensures that only users within the same institution can access the challenge.
+
 
 * **Expected Outcome**: Admins efficiently deploy engagement initiatives with bulk participant management and trackable sustainability goals
-
 
 
 ##### (4) Institution Notification System (US18 - Extra Feature)
