@@ -1,0 +1,67 @@
+We are currently using placeholder visuals on the Education Dashboard Page of the EkoEarn platform. Your task is to connect these four graph-based modals to real data, using the GHG Protocol Scope 3 Calculation Methodology.
+
+Objective:
+Update the following four dashboard components to dynamically calculate and visualise Scope 3 emissions data based on user input, using proper emissions factors and formulas as per the GHG Protocol:
+•	Active User Trend
+•	Carbon Reduction (Daily CO₂ reduction in kg)
+•	Action Distribution (Types of sustainable actions performed)
+•	Department Engagement (Participation by academic department)
+
+Add Dropdown Functionality:
+Each user (e.g. sustainability officer, ESG manager) should be able to:
+•	Select a Scope 3 emissions category from a dropdown menu (e.g. Category 3 – Fuel- and Energy-related Activities, Category 6 – Business Travel, etc.)
+•	Input activity-specific data fields relevant to that category, such as:
+	Energy consumption (kWh)
+	Travel distance (km)
+	Waste generated (kg)
+	Freight distance & weight (ton-km)
+	Employee commuting modes and distances
+•	Upon submission, the system should:
+	Apply the correct formula + emissions factor from the GHG Protocol
+	Calculate kg CO₂e for the selected activity
+	Push the data to the database (Firebase or equivalent)
+
+Graph Integration Instructions:
+Update each graph as follows:
+1. Active User Trend
+•	Reflect users entering Scope 3 data or logging sustainable actions
+•	X-axis: Date (last 30 days)
+•	Y-axis: Unique active users per day
+•	Source: User ID activity logs from emissions input form
+2. Carbon Reduction (Daily CO₂ Saved)
+•	For each day, sum all CO₂e reductions from submitted actions
+•	Break down reductions by department or category
+•	Use bar or line chart
+3. Action Distribution
+•	Show % share of actions by Scope 3 category (e.g. commuting, waste, procurement)
+•	Use pie or stacked bar chart
+•	Label by category and colour code
+4. Department Engagement
+•	Show total CO₂e entries logged by users within each department
+•	Also show participation rate (active users / total users in department)
+•	Allow sorting and filtering
+
+Technical Notes:
+•	Use a config file or database collection to store:
+◦	Scope 3 categories
+◦	Input field mappings
+◦	Emission factors (default or institution-customised)
+◦	Calculation formulas
+•	Example:
+json
+CopyEdit
+{
+  "category": "Fuel and Energy-related Activities",
+  "fields": ["Electricity Purchased (kWh)"],
+  "emission_factor": 0.92,
+  "formula": "CO2e = kWh * emission_factor"
+}
+•	Ensure that results are stored with:
+◦	Timestamp
+◦	Department ID
+◦	Scope 3 Category
+◦	User ID (optional for anonymity)
+◦	Calculated CO₂e
+
+Goal:
+Enable the platform to automatically calculate and visualise Scope 3 emissions by department and action type, in real time, based on GHG Protocol guidance — turning the placeholder dashboard into a live, interactive enterprise ESG tracking tool.

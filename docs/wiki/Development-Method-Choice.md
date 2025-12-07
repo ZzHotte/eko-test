@@ -1,0 +1,1 @@
+Development will build upon the existing EkoEarn codebase, maintained within the University of Melbourne’s COMP90082 subject repository and migrated to Replit for delivery.
