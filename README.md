@@ -1,9 +1,9 @@
 # EkoEarn - Climate-Tech Sustainability Platform
-**EkoEarn** is a comprehensive climate-tech platform that bridges individual sustainability actions with enterprise-level impact tracking. Through sustainability challenges, eco-coin rewards, and compliance-ready ESG reporting, EkoEarn empowers governments, businesses, and educational institutions to drive measurable environmental change while meeting global sustainability standards.
+**EkoEarn** is a climate-tech platform that bridges individual sustainability actions with enterprise-level impact tracking. Through sustainability challenges, eco-coin rewards, and compliance-ready ESG reporting, EkoEarn empowers governments, businesses, and educational institutions to drive measurable environmental change while meeting global sustainability standards.
 
 
 ## Executive Summary  
-* **Project Overall Success Criteria**: Deliver a prioritised Scope 3 engine, mock challenge integration, sample sector reports, and data contracts as the foundation for iterative expansion — [see full details](docs/sprint1/background/Project-Background-&-Scope.md).  
+* **Overall Success Criteria**: Deliver a prioritised Scope 3 engine, mock challenge integration, sample sector reports, and data contracts as the foundation for iterative expansion — [see full details](docs/sprint1/background/Project-Background-&-Scope.md).  
 * **Sprint 1 (Aug 13 – 29)**: Aligned on product vision and scope, delivered a demo-able prototype, an initial product backlog, and core technical setup — laying the foundation for iterative development.  
 * **Sprint 2 (Sep 1 – 29)**: Established database and authentication foundations, delivered role-based access control, refactored frontend to API-driven architecture, and built challenge creation with scalable data integration, and readiness for Scope 3 emissions engine.  
 * **Sprint 3 (Oct 1 - 24)**: Deliver SSO integration, complete challenge CRUD with mobile sync, and implement EPA/Defra-based Scope 3 emission calculations.
